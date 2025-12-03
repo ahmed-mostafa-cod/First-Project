@@ -1,0 +1,3 @@
+﻿  project 1.cpp
+C:\Users\C-TECH\source\repos\project 1\project 1\project 1.cpp(75,1): warning C4715: 'WhoWonTheRound': not all control paths return a value
+  project 1.vcxproj -> C:\Users\C-TECH\source\repos\project 1\x64\Debug\project 1.exe
