@@ -1,0 +1,13 @@
+# Ignore Visual Studio temporary files, build folders, and executables
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.log
+*.tlog
+*.ilk
+*.idb
+*.cache
